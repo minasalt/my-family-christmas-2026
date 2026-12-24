@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiệc Giáng Sinh 2026</title>
+<meta name="claude:search" content="Thiệp mời điện tử cho buổi tiệc Giáng Sinh của một đại gia đình Công giáo. Người xem đọc lời mời, giờ và địa điểm, mở chỉ đường, xem chương trình văn nghệ, thực đơn, chơi trò lật ô kính tìm cặp hình và đọc lời chúc. Giao diện tiếng Việt, chữ to, phong cách tranh minh hoạ hạt với quả cầu tuyết Thánh Gia, sân khấu màn nhung và đèn vàng ấm cúng. Christmas party invitation website with a memory game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Calistoga&family=Playwrite+VN&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;
+  --wine:#7a0c2a;--wine2:#58061d;--night:#0a3329;--plum:#22081d;--navy:#18245f;--green:#0b5b41;
+  --red:#e0203f;--pink:#ffb6c9;--lamp:#ffd668;--orange:#f08a2c;--mint:#a8e0ba;--sky:#b9c6fb;
+  --cream:#fff3e3;--ink:#3d0718;--wood:#4a1a14;
+  --nav:4.6rem;--hat:url(img/ve/hat.png);
+  --title:Calistoga,Georgia,serif;--hand:"Playwrite VN","Segoe Script",cursive}
+html{font-size:100%;scroll-padding-top:0;-webkit-text-size-adjust:100%}
+html.big{font-size:120%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wine2);color:var(--ink);font:1.125rem/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img,svg{display:block;max-width:100%;height:auto}
+h2{font:400 clamp(2.1rem,8vw,3.5rem)/1.2 var(--title);text-wrap:balance}
+h3{font:400 1.5rem/1.3 var(--title)}
+button,.btn{font:600 1.0625rem/1.2 "Be Vietnam Pro",system-ui,sans-serif;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px;border-radius:6px}
+.light :focus-visible{outline-color:var(--red)}
+.band{position:relative;padding:clamp(56px,8vw,104px) max(20px,calc((100vw - 1160px)/2));background-image:var(--hat)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:3.4rem;padding:.7rem 1.4rem;border:2px solid transparent;border-radius:999px;text-decoration:none;text-align:center}
+.btn svg{width:1.4em;height:1.4em;flex:none}
+.main{background:var(--lamp);color:var(--ink)}
+.line{background:none;border-color:currentColor}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.ico{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* thanh điều hướng */
+nav{position:fixed;inset:auto 0 0;z-index:20;height:var(--nav);display:grid;grid-template-columns:repeat(5,1fr);background:var(--wine2);color:#ffe3cf;border-top:3px solid var(--lamp)}
+nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:max(13px,min(.84rem,3.7vw));font-weight:600;line-height:1.1;text-decoration:none;white-space:nowrap}
+nav a svg{width:1.7rem;height:1.7rem}
+nav a[aria-current]{background:var(--lamp);color:var(--ink)}
+.tools{position:absolute;z-index:21;top:8px;right:14px;left:14px;display:flex;justify-content:space-between;color:#fff1dc}
+.tools button{display:inline-flex;align-items:center;gap:.45em;min-height:44px;padding:.4rem .95rem;white-space:nowrap;border:2px solid var(--lamp);border-radius:999px;background:var(--wine2);font-size:1rem}
+.tools button[aria-pressed=true]{background:var(--lamp);color:var(--ink)}
+.big .tools button{font-size:.85rem}
+.tools svg{width:1.3em;height:1.3em}
+
+/* đồ sân khấu dùng chung */
+.awn{position:relative;z-index:3;height:112px;background:url(img/ve/mai.webp) 50% 100%/130px 91px repeat-x,linear-gradient(#a50f33,#a50f33) 0 0/100% calc(100% - 60px) no-repeat}
+.bulbs{position:relative;z-index:2;height:30px;background:var(--wine);border-top:5px solid var(--lamp)}
+.bulbs::before,.bulbs::after{content:"";position:absolute;inset:-14px 0 0;background:radial-gradient(circle at 50% 12px,#fffbe8 0 4px,#ffe28a 5px 7px,#ffb52e66 8px,#ffb52e00 15px) 50% 0/64px 30px repeat-x}
+.bulbs::after{background-position-x:calc(50% + 32px)}
+.bulbs::before{animation:tw 1.3s ease-in-out infinite alternate}
+.bulbs::after{animation:tw 1.3s ease-in-out -1.3s infinite alternate}
+@keyframes tw{from{opacity:.4}to{opacity:1}}
+
+/* mở đầu */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr);background:var(--night) var(--hat);color:#fff3e3;text-align:center;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;top:64px;left:-26px;width:min(56vw,460px);aspect-ratio:575/300;background:url(img/ve/man-xanh.webp) 0 0/100% 100%}
+.hero::after{left:auto;right:-26px;transform:scaleX(-1)}
+.dots{position:absolute;inset:0;background:url(img/ve/dom-sao.webp) 0 0/300px;opacity:.6;-webkit-mask:linear-gradient(#0000 min(84vw,30rem),#000 min(96vw,34rem));mask:linear-gradient(#0000 min(84vw,30rem),#000 min(96vw,34rem))}
+/* chấm sao không được nằm sau chữ, kẻo lẫn với dấu tiếng Việt */
+#loi-chuc .dots{-webkit-mask:linear-gradient(#000 min(100vw,26rem),#0000 min(118vw,31rem));mask:linear-gradient(#000 min(100vw,26rem),#0000 min(118vw,31rem))}
+.top{position:relative;z-index:4;padding:26px 16px 0}
+.from{font:400 clamp(1.05rem,4.7vw,1.5rem)/1.9 var(--hand);color:var(--lamp)}
+h1{font:400 clamp(2rem,12.4vw,5.6rem)/1.1 var(--title);color:#fff3e3}
+h1 span{display:block}
+.when{margin-top:.5rem;font:400 clamp(1.2rem,6.9vw,2.2rem)/1.25 var(--title);color:var(--lamp)}
+.scene{position:relative;z-index:3;width:min(126vw,640px);margin:14px 0 -22px;justify-self:center;aspect-ratio:1200/930;cursor:pointer}
+.scene img{width:100%;height:100%}
+.snow{position:absolute;left:20.7%;top:4.1%;width:58.6%;aspect-ratio:1;border-radius:50%;overflow:hidden}
+.snow i{position:absolute;inset:-160px 0 0;background:url(img/ve/tuyet.webp) 0 0/160px;animation:fall 9s linear infinite}
+.snow i+i{background-position:70px 0;background-size:107px 80px;animation-duration:15s}
+.snow i:last-child{background-size:80px;opacity:0;animation-duration:2.4s;transition:opacity 1.6s}
+.shake .snow i:last-child{opacity:.95;transition-duration:.15s}
+.shake img{animation:shake .7s ease-in-out}
+@keyframes fall{to{transform:translateY(160px)}}
+@keyframes shake{20%{transform:rotate(-3deg)}45%{transform:rotate(3deg)}70%{transform:rotate(-1.6deg)}}
+.info{position:relative;z-index:2;padding:20px 20px calc(var(--nav) + 30px);background:var(--wine) var(--hat)}
+.where{margin:0 auto;font-size:1.1875rem;max-width:24em;text-wrap:balance}
+.left{margin:.5rem 0 1rem;font-weight:600;color:var(--lamp)}
+.info .acts{justify-content:center}
+.hang{position:absolute;inset:60px 0 auto;z-index:2;height:0}
+.hang b{position:absolute;top:0;width:var(--s);padding-top:var(--d);transform-origin:50% 0;animation:sway var(--t) ease-in-out infinite alternate}
+.hang b::before{content:"";position:absolute;top:0;left:calc(50% - 1px);width:2px;height:calc(var(--d) + 6px);background:#d9b36a}
+.hang img{position:relative;width:100%;cursor:pointer}
+.hang b.hit{animation:hit 1.8s ease-out}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+@keyframes hit{15%{transform:rotate(11deg)}38%{transform:rotate(-8deg)}60%{transform:rotate(5deg)}80%{transform:rotate(-2deg)}100%{transform:rotate(0)}}
+.wide{display:none}
+
+/* thiệp mời: lá thư */
+#thiep-moi{background-color:var(--wine);color:var(--cream)}
+.letter{position:relative;display:grid;gap:30px;padding:38px 20px 40px;background:var(--cream) var(--hat);color:var(--ink);border:14px solid;border-image:repeating-linear-gradient(-45deg,var(--red) 0 20px,var(--cream) 20px 32px,var(--green) 32px 52px,var(--cream) 52px 64px) 14;margin-inline:-6px}
+.letter .hi{font:400 clamp(1.1rem,4.7vw,1.5rem)/2 var(--hand);color:#b0123a;text-wrap:balance}
+.letter .body p+p{margin-top:1.1em}
+.letter h2{margin-bottom:.6rem}
+.body{font-size:1.1875rem;line-height:1.7;max-width:34em}
+.sign{margin-top:1.6em!important;line-height:1.5}
+.sign strong{display:block;font:400 clamp(1.35rem,5.6vw,1.9rem)/2 var(--hand);color:#b0123a}
+.post{position:relative;max-width:26rem;width:100%;margin:0 auto;transform:rotate(2deg)}
+.stamp{padding:13px;background:radial-gradient(circle,#0000 5px,#fff 5.6px) -8px -8px/16px 16px round;filter:drop-shadow(0 5px 0 #e6c6ac)}
+.stamp img{width:100%;aspect-ratio:1125/1110;object-fit:cover;outline:5px solid #fff}
+.mark{position:absolute;right:-6px;top:-26px;width:9.6rem;transform:rotate(-14deg);color:#8c0c2e}
+.mark text{font-family:"Be Vietnam Pro",sans-serif;font-weight:700;fill:currentColor}
+.prep{margin-top:clamp(48px,6vw,76px)}
+.prep ul{display:grid;gap:14px;margin-top:22px}
+.prep li{display:grid;grid-template-columns:6.4rem 1fr;gap:14px;align-items:center;padding:16px 18px 16px 12px;border-radius:26px;color:var(--ink);background:var(--pink) var(--hat)}
+.prep li:nth-child(2){background-color:var(--lamp)}.prep li:nth-child(3){background-color:var(--mint)}
+.prep p{margin-top:.1rem;font-size:1.125rem;line-height:1.5}
+
+/* văn nghệ: sân khấu */
+#van-nghe{background-color:var(--plum);color:#ffeeda;padding-top:0}
+.stage{position:relative;margin:0 calc(50% - 50vw);padding-top:52px;background:#a50f33;overflow:hidden}
+.stage picture img{width:100%;height:clamp(360px,96vw,680px);object-fit:cover;object-position:50% 0}
+.stage .awn{position:absolute;inset:-34px 0 auto}
+.drape{position:absolute;z-index:2;top:0;bottom:24px;left:-4px;width:clamp(92px,25vw,235px);max-width:none;height:calc(100% - 24px)}
+.drape+.drape{left:auto;right:-4px;transform:scaleX(-1)}
+.stage .bulbs{position:absolute;inset:auto 0 0}
+.show{padding-top:36px}
+.show>p{margin-top:.4rem;max-width:36em;font-size:1.1875rem}
+.acts-list{margin-top:24px;display:grid;column-gap:56px}
+.acts-list li{display:grid;grid-template-columns:2.8rem 1fr auto;column-gap:10px;align-items:center;padding:13px 0;border-top:2px dotted #7d4266}
+.acts-list li>b{font:400 1.95rem/1 var(--title);color:var(--lamp)}
+.acts-list strong{display:block;text-wrap:balance;font-size:1.25rem;line-height:1.35;font-weight:700;color:#fff6e8}
+.acts-list span{display:block;line-height:1.45;color:#ffd9dd}
+.acts-list em{display:grid;justify-items:center;align-content:center;gap:2px;width:5.2rem;padding:.45rem .1rem;border-radius:16px;font-style:normal;font-size:.95rem;font-weight:700;line-height:1.2;color:var(--ink);background:var(--c);white-space:nowrap}
+.acts-list em svg{width:1.7rem;height:1.7rem}
+.jury{margin-top:clamp(44px,6vw,68px)}
+.jury ul{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 12px;margin-top:22px;justify-items:center}
+.jury li{position:relative;z-index:0;width:min(100%,8.4rem);aspect-ratio:1;display:grid;place-content:center;text-align:center;border-radius:50%;background:var(--lamp);box-shadow:inset 0 0 0 5px var(--lamp),inset 0 0 0 7px #c9661f;color:var(--ink);margin-bottom:30px;line-height:1.2;font-weight:600}
+.jury li:nth-child(2n){background:var(--pink);box-shadow:inset 0 0 0 5px var(--pink),inset 0 0 0 7px #d23a63}
+.jury li::after{content:"";position:absolute;z-index:-1;left:calc(50% - 7px);top:97%;width:14px;height:40px;border-radius:0 0 7px 7px;background:#c77436}
+.jury li strong{font:400 clamp(1.3rem,5.4vw,1.6rem)/1.2 var(--title)}
+
+/* món ăn: khăn trải đàn */
+#mon-an{background-color:#ffeedd;padding-top:0;padding-bottom:0}
+.cloth{height:150px;margin:0 calc(50% - 50vw);background:url(img/ve/khan-tren.webp) 0 0/260px 150px repeat-x}
+.hem{height:104px;background:url(img/ve/khan-duoi.webp) 0 0/260px 104px repeat-x,linear-gradient(#0000 80%,var(--green) 80%)}
+#mon-an h2{margin-top:8px}
+.menu{display:grid;gap:34px;margin:18px 0 34px}
+.menu h3{color:#b0123a}
+.menu ul{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 14px;margin-top:8px}
+.menu li{text-align:center;font-weight:600;font-size:1.1875rem;line-height:1.35;text-wrap:balance}
+.menu li img{width:min(100%,12rem);margin:0 auto 6px}
+
+/* trò chơi: ô cửa kính */
+#tro-choi{background-color:var(--green);color:#fff3e3}
+.play{display:grid;gap:10px;align-items:center}
+.play p{max-width:34em;margin-top:.7rem;font-size:1.1875rem}
+.lv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;max-width:28rem}
+.lv button{min-height:4rem;padding:.4rem;border:2px solid #8fd3ae;border-radius:18px;background:none;line-height:1.3}
+.lv small{display:block;font-size:.95rem;font-weight:500}
+.lv button[aria-pressed=true]{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}
+.play .say{min-height:3.2em;font-weight:600;color:var(--lamp)}
+.window{display:grid;width:100%;max-width:33rem;margin:0 auto;padding:14px;background:var(--wood);box-shadow:inset 0 0 0 4px #9a4326,0 0 0 6px var(--lamp),0 16px 0 6px #073d2b}
+.board,.win{grid-area:1/1}
+.board{align-self:start;display:grid;grid-template-columns:repeat(var(--c),1fr);gap:9px;perspective:900px}
+.board button{position:relative;aspect-ratio:1;padding:0;border:0;background:none;transform-style:preserve-3d;transition:transform .42s;border-radius:0}
+.board button.on{transform:rotateY(180deg)}
+.board i,.board button>span{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.board i{background-size:calc(var(--c)*100%) calc(var(--r)*100%);box-shadow:inset 0 0 0 2px #1d0a08}
+.board button>span{transform:rotateY(180deg);background:var(--hat),radial-gradient(circle at 35% 25%,#fff8e8,#ffe0b8);display:grid;place-items:center;padding:7%}
+.board .ok>span{background:var(--hat),radial-gradient(circle at 35% 25%,#fff8dc,#ffcd5c);box-shadow:inset 0 0 0 4px var(--orange)}
+.board span img{width:100%}
+.win{position:relative;display:grid;align-content:center;justify-items:center;gap:14px;padding:20px;text-align:center;background:var(--cream) var(--hat);color:var(--ink)}
+.win[hidden]{display:none}
+.win h3{font-size:1.7rem;color:#b0123a}
+.win p{margin:0}
+.win q{display:block;quotes:"“" "”";font:400 1.3rem/1.45 var(--title);text-wrap:balance;margin-top:.3rem}
+.win cite{display:block;font-style:normal;margin-top:.3rem;text-wrap:balance}
+.win .main{background:var(--wine);color:#fff1dc}
+
+/* lời chúc */
+#loi-chuc{background-color:var(--navy);color:#f4f2ff}
+.bless{position:relative;display:grid;gap:34px}
+.arch{position:relative;width:min(100%,25rem);margin:0 auto}
+.arch>img:first-child{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 40%;border:9px solid var(--lamp);border-radius:999px 999px 26px 26px;box-shadow:0 0 0 7px var(--navy),0 0 0 12px var(--pink)}
+.arch>img+img{position:absolute;width:5.4rem;left:calc(50% - 2.7rem);top:-3.2rem}
+.bless blockquote{margin:0;font:400 clamp(1.7rem,7.4vw,2.8rem)/1.3 var(--title);color:var(--lamp);text-wrap:balance}
+.bless cite{display:block;margin:.5rem 0 1.5rem;font-style:normal}
+.bless p{font-size:1.1875rem;line-height:1.7;max-width:33em}
+.bless p+p{margin-top:1em}
+.bless .sign strong{color:var(--lamp)}
+footer{background:var(--pink) var(--hat);color:var(--ink);padding:48px max(20px,calc((100vw - 1160px)/2)) calc(var(--nav) + 40px)}
+footer p{font-size:1.1875rem;margin:.5rem 0 20px}
+.note{min-height:1.6em;margin:.6rem 0 0!important;font-weight:600}
+
+@media(min-width:620px){
+  .letter{padding:44px 40px}
+  .prep ul{grid-template-columns:repeat(3,1fr)}
+  .prep li{grid-template-columns:1fr;align-content:start;padding:20px 22px 26px}
+  .prep li img{width:8.4rem}
+  .jury ul{grid-template-columns:repeat(6,1fr)}
+  .jury li strong{font-size:clamp(1rem,2.6vw,1.6rem)}
+  .menu ul{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:900px){
+  :root{--nav:4.4rem}
+  html{scroll-padding-top:var(--nav)}
+  nav{inset:0 0 auto;grid-template-columns:repeat(5,auto);justify-content:start;gap:4px;border:0;padding-left:max(12px,calc((100vw - 1200px)/2))}
+  nav a{flex-direction:row;gap:9px;padding:0 clamp(8px,1.4vw,18px);font-size:1rem}
+  nav a svg{width:1.4rem;height:1.4rem}
+  .big nav a svg{display:none}
+  .big nav a{font-size:.9rem}
+  .tools{position:fixed;top:0;left:auto;right:max(16px,calc((100vw - 1160px)/2));height:var(--nav);align-items:center;gap:8px}
+  .tools button{font-size:.95rem}
+  .big .tools button{font-size:.85rem;padding-inline:.7rem}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto 1fr auto auto 1fr auto;min-height:min(100vh,900px);padding-top:var(--nav);text-align:left}
+  .hero .dots{-webkit-mask:linear-gradient(90deg,#0000 50%,#000 58%);mask:linear-gradient(90deg,#0000 50%,#000 58%)}
+  #loi-chuc .dots{-webkit-mask:linear-gradient(90deg,#000 42%,#0000 47%);mask:linear-gradient(90deg,#000 42%,#0000 47%)}
+  .hero>.awn{grid-area:1/1/2/3;height:74px}
+  .hero::before,.hero::after{top:calc(var(--nav) + 30px)}
+  .top{grid-area:3/1;padding:0 20px 0 max(20px,calc((100vw - 1160px)/2))}
+  .info{grid-area:4/1;padding:18px 20px 0 max(20px,calc((100vw - 1160px)/2));background:none}
+  .scene{grid-area:2/2/6/3;align-self:end;width:min(100%,720px);margin:40px 0 -26px}
+  .hero>.bulbs{grid-area:6/1/7/3;height:44px}
+  h1{font-size:clamp(2.6rem,5.2vw,4.8rem)}
+  .hero::before,.hero::after{width:380px;left:-70px}.hero::after{left:auto;right:-70px}
+  .where{margin-left:0}.info .acts{justify-content:start}
+  .hang{top:calc(var(--nav) + 30px)}
+  .wide{display:block}.slim{display:none}
+  .letter{grid-template-columns:1.15fr 1fr;gap:56px;align-items:center;padding:56px 60px;margin:0}
+  .stage{padding-top:64px}
+  .stage .awn{top:0;height:96px;background-size:160px 112px,100% calc(100% - 70px)}
+  .acts-list{grid-template-columns:1fr 1fr;grid-template-rows:repeat(7,auto);grid-auto-flow:column}
+  .menu{grid-template-columns:4fr 1fr;gap:28px}
+  .menu ul{grid-template-columns:repeat(4,1fr)}
+  .menu div+div ul{grid-template-columns:1fr}
+  .play{grid-template-columns:1fr 1.05fr;gap:64px}
+  .bless{grid-template-columns:1fr 1.15fr;gap:72px;align-items:center}
+  footer{display:grid;grid-template-columns:1fr auto;gap:10px 40px;align-items:center;padding-bottom:48px}
+  footer p{margin-bottom:0}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="tools">
+  <button id="big" type="button" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 7.5 5 13 19M4 14h7M15 19l3.5-9 3.5 9M16.2 16h4.6"/></svg>Chữ to hơn</button>
+  <button id="music" type="button" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Bật nhạc</span></button>
+</div>
+
+<nav aria-label="Các phần của thiệp">
+  <a href="#thiep-moi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v13H3zM3 7l9 7 9-7"/></svg>Thiệp mời</a>
+  <a href="#van-nghe"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Văn nghệ</a>
+  <a href="#mon-an"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18a9 9 0 0 1-5 8H8a9 9 0 0 1-5-8zM9 8c-2-2 1-3 0-5M14 8c-2-2 1-3 0-5"/></svg>Món ăn</a>
+  <a href="#tro-choi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h8v14H3zM14 6l7 1-2 13-6-1M7 9.5l1.8 2.5L7 14.5 5.2 12z"/></svg>Trò chơi</a>
+  <a href="#loi-chuc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 11h8v10H8zM12 11V8.5M12 8c-3-2 0-4 0-6 1 2 3 4 0 6zM5 21h14"/></svg>Lời chúc</a>
+</nav>
+
+<main>
+<header class="hero" id="dau-trang">
+  <div class="dots"></div>
+  <div class="awn"></div>
+  <div class="hang" id="hang" aria-hidden="true"></div>
+  <div class="top">
+    <p class="from">Trân trọng kính mời</p>
+    <h1><span>Tiệc Giáng Sinh</span> 2026</h1>
+    <p class="when">18g00, thứ Sáu 25/12/2026</p>
+  </div>
+  <div class="scene" id="scene"><img src="img/ve/canh.webp" width="1500" height="1163" fetchpriority="high" alt="Quả cầu tuyết đề tên Gia đình HCQM: Đức Mẹ, Thánh Giuse và Chúa Hài Đồng trong hang đá dưới ngôi sao sáng, phía sau là nhà thờ nhỏ"><div class="snow" aria-hidden="true"><i></i><i></i><i></i></div></div>
+  <div class="bulbs"></div>
+  <div class="info">
+    <p class="where">Nhà 5/19, khu phố 6, phường Long&nbsp;Bình, TP.&nbsp;Đồng&nbsp;Nai</p>
+    <p class="left" id="left"></p>
+    <div class="acts">
+      <a class="btn main" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=5%2F19%20Khu%20ph%E1%BB%91%206%2C%20Ph%C6%B0%E1%BB%9Dng%20Long%20B%C3%ACnh%2C%20%C4%90%E1%BB%93ng%20Nai"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c5-6 7-9 7-13a7 7 0 0 0-14 0c0 4 2 7 7 13z"/><circle cx="12" cy="9" r="2.5"/></svg>Chỉ đường</a>
+      <a class="btn line" href="#thiep-moi">Đọc thiệp mời</a>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="thiep-moi">
+  <div class="letter light">
+    <div>
+      <h2>Thiệp mời</h2>
+      <div class="body">
+        <p class="hi">Kính thưa các bác, các cô, các chú và các cháu,</p>
+        <p>Thay mặt đại gia đình, chúng tôi trân trọng kính mời cả nhà đến dự tiệc mừng Giáng Sinh lần thứ 2026. Gia đình rất vui mừng và hân hạnh được chào đón các bác, các cô, các chú và các cháu!</p>
+        <p>Năm nay, đại gia đình mình có tổ chức cuộc thi văn nghệ cho các cháu. Kính mời các ông bà tham gia làm Ban giám khảo.</p>
+        <p class="sign">Trân trọng,<br>Thay mặt đại gia đình<strong>Gia đình HCQM</strong></p>
+      </div>
+    </div>
+    <div class="post">
+      <div class="stamp"><img src="img/cua-so.jpg" width="1125" height="1110" loading="lazy" alt="Phòng khách với cây thông, vòng hoa đỏ và ô cửa kính màu"></div>
+      <svg class="mark" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="vong" d="M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><circle cx="80" cy="80" r="77" fill="#fff3e3d9"/><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="80" cy="80" r="75"/><circle cx="80" cy="80" r="48"/></g><text font-size="14" text-anchor="middle"><textPath href="#vong" startOffset="25%">Long Bình, Đồng Nai</textPath></text><text font-size="14" text-anchor="middle"><textPath href="#vong" startOffset="75%">Noel an lành</textPath></text><text x="80" y="79" font-size="14.5" text-anchor="middle">25.12.2026</text><text x="80" y="97" font-size="14.5" text-anchor="middle">18g00</text></svg>
+    </div>
+  </div>
+  <div class="prep">
+    <h2>Cả nhà chuẩn&nbsp;bị giúp&nbsp;nhé</h2>
+    <ul id="prep"></ul>
+  </div>
+</section>
+
+<section class="band" id="van-nghe">
+  <div class="stage"><picture><source media="(min-width:900px)" srcset="img/phong-khach.jpg"><img src="img/phong-khach-doc.jpg" width="1200" height="1038" loading="lazy" alt="Sân khấu của các cháu: cây đàn piano, đàn guitar và violin trong phòng khách"></picture><img class="drape" src="img/ve/man-do.webp" alt=""><img class="drape" src="img/ve/man-do.webp" alt=""><div class="awn"></div><div class="bulbs"></div></div>
+  <div class="show">
+    <h2>Cuộc thi văn nghệ</h2>
+    <p>14 tiết mục do các cháu và gia đình biểu diễn.</p>
+    <ol class="acts-list" id="acts"></ol>
+    <div class="jury">
+      <h2>Ban giám khảo</h2>
+      <ul id="jury"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band light" id="mon-an">
+  <div class="cloth"></div>
+  <h2>Trên bàn tiệc</h2>
+  <div class="menu">
+    <div><h3>Món chính</h3><ul id="mains"></ul></div>
+    <div><h3>Món tráng miệng</h3><ul id="sweets"></ul></div>
+  </div>
+  <div class="cloth hem"></div>
+</section>
+
+<section class="band" id="tro-choi">
+  <div class="play">
+    <div>
+      <h2>Mở ô cửa kính</h2>
+      <p>Sau mỗi ô kính là một món đồ có thật trong nhà. Chạm vào hai ô để mở, hai hình giống nhau thì được giữ lại. Mở hết cửa sổ, cả nhà nhận một lộc Lời Chúa.</p>
+      <div class="lv" id="lv" role="group" aria-label="Chọn độ khó"></div>
+      <p class="say" id="say" aria-live="polite"></p>
+    </div>
+    <div class="window">
+      <div class="board" id="board"></div>
+      <div class="win" id="win" hidden>
+        <h3 tabindex="-1">Cửa sổ đã mở hết!</h3>
+        <p id="score"></p>
+        <p>Lộc Lời Chúa của bạn:<q id="verse"></q><cite id="ref"></cite></p>
+        <button class="btn main" id="again" type="button">Chơi ván nữa</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="loi-chuc">
+  <div class="dots"></div>
+  <div class="bless">
+    <figure class="arch"><img src="img/hang-da.jpg" width="742" height="800" loading="lazy" alt="Tượng Thánh Gia bên máng cỏ, có thiên thần dang cánh che chở"><img src="img/ve/sao.webp" width="240" height="240" alt=""></figure>
+    <div>
+      <blockquote>“Vinh danh Thiên Chúa trên các tầng trời, và bình an dưới thế cho người thiện tâm.”</blockquote>
+      <cite>Tin Mừng theo Thánh Luca 2, 14</cite>
+      <p>Mừng Chúa Giêsu Giáng Sinh, nguyện xin Chúa Hài Đồng ban muôn ơn lành hồn xác xuống trên từng mái nhà trong đại gia đình mình.</p>
+      <p>Xin cho ông bà được mạnh khỏe, an vui bên con cháu. Xin cho cha mẹ luôn thuận hòa, yêu thương và vững lòng cậy trông. Xin cho các cháu ngoan ngoãn, chăm chỉ và lớn lên trong đức tin.</p>
+      <p>Nhờ lời chuyển cầu của Đức Mẹ Maria và Thánh Cả Giuse, xin cho đại gia đình mình luôn hiệp nhất, để mỗi mái nhà là một hang đá ấm áp cho Chúa ngự vào. Amen.</p>
+      <p class="sign">Chúc mừng Giáng Sinh!<strong>Gia đình HCQM</strong></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="light">
+  <div>
+    <h2>Hẹn gặp cả nhà!</h2>
+    <p>18g00, thứ Sáu 25/12/2026<br><span id="addr">Nhà 5/19, khu phố 6, phường Long&nbsp;Bình, TP.&nbsp;Đồng&nbsp;Nai</span></p>
+  </div>
+  <div>
+    <div class="acts">
+      <a class="btn" id="map2" style="background:var(--wine);color:#fff1dc" target="_blank" rel="noopener">Chỉ đường</a>
+      <button class="btn line" id="copy" type="button">Chép địa chỉ</button>
+    </div>
+    <p class="note" id="copied" aria-live="polite"></p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
