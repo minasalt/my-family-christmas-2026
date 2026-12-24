@@ -15,14 +15,15 @@
   --cream:#fff3e3;--ink:#3d0718;--wood:#4a1a14;
   --nav:4.6rem;--hat:url(img/ve/hat.png);
   --title:Calistoga,Georgia,serif;--hand:"Playwrite VN","Segoe Script",cursive}
-html{font-size:100%;scroll-padding-top:0;-webkit-text-size-adjust:100%}
-html.big{font-size:120%}
+/* Cỡ chữ: thường 89% (chữ đọc khoảng 16-17px), "Chữ to hơn" 120%. --k chỉnh các tựa đề theo cùng tỉ lệ */
+html{--k:.89;font-size:89%;scroll-padding-top:0;-webkit-text-size-adjust:100%}
+html.big{--k:1;font-size:120%}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--wine2);color:var(--ink);font:1.125rem/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
 ul,ol{list-style:none}
 img,svg{display:block;max-width:100%;height:auto}
-h2{font:400 clamp(2.1rem,8vw,3.5rem)/1.2 var(--title);text-wrap:balance}
+h2{font:400 clamp(2.1rem,8vw*var(--k),3.5rem)/1.2 var(--title);text-wrap:balance}
 h3{font:400 1.5rem/1.3 var(--title)}
 button,.btn{font:600 1.0625rem/1.2 "Be Vietnam Pro",system-ui,sans-serif;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 a{color:inherit}
@@ -64,10 +65,10 @@ nav a[aria-current]{background:var(--lamp);color:var(--ink)}
 /* chấm sao không được nằm sau chữ, kẻo lẫn với dấu tiếng Việt */
 #loi-chuc .dots{-webkit-mask:linear-gradient(#000 min(100vw,26rem),#0000 min(118vw,31rem));mask:linear-gradient(#000 min(100vw,26rem),#0000 min(118vw,31rem))}
 .top{position:relative;z-index:4;padding:26px 16px 0}
-.from{font:400 clamp(1.05rem,4.7vw,1.5rem)/1.9 var(--hand);color:var(--lamp)}
-h1{font:400 clamp(2rem,12.4vw,5.6rem)/1.1 var(--title);color:#fff3e3}
+.from{font:400 clamp(1.05rem,4.7vw*var(--k),1.5rem)/1.9 var(--hand);color:var(--lamp)}
+h1{font:400 clamp(2rem,12.4vw*var(--k),5.6rem)/1.1 var(--title);color:#fff3e3}
 h1 span{display:block}
-.when{margin-top:.5rem;font:400 clamp(1.2rem,6.9vw,2.2rem)/1.25 var(--title);color:var(--lamp)}
+.when{margin-top:.5rem;font:400 clamp(1.2rem,6.9vw*var(--k),2.2rem)/1.25 var(--title);color:var(--lamp)}
 .scene{position:relative;z-index:3;width:min(126vw,640px);margin:14px 0 -22px;justify-self:center;aspect-ratio:1200/930;cursor:pointer}
 .scene img{width:100%;height:100%}
 .snow{position:absolute;left:20.7%;top:4.1%;width:58.6%;aspect-ratio:1;border-radius:50%;overflow:hidden}
@@ -94,12 +95,12 @@ h1 span{display:block}
 /* thiệp mời: lá thư */
 #thiep-moi{background-color:var(--wine);color:var(--cream)}
 .letter{position:relative;display:grid;gap:30px;padding:38px 20px 40px;background:var(--cream) var(--hat);color:var(--ink);border:14px solid;border-image:repeating-linear-gradient(-45deg,var(--red) 0 20px,var(--cream) 20px 32px,var(--green) 32px 52px,var(--cream) 52px 64px) 14;margin-inline:-6px}
-.letter .hi{font:400 clamp(1.1rem,4.7vw,1.5rem)/2 var(--hand);color:#b0123a;text-wrap:balance}
+.letter .hi{font:400 clamp(1.1rem,4.7vw*var(--k),1.5rem)/2 var(--hand);color:#b0123a;text-wrap:balance}
 .letter .body p+p{margin-top:1.1em}
 .letter h2{margin-bottom:.6rem}
 .body{font-size:1.1875rem;line-height:1.7;max-width:34em}
 .sign{margin-top:1.6em!important;line-height:1.5}
-.sign strong{display:block;font:400 clamp(1.35rem,5.6vw,1.9rem)/2 var(--hand);color:#b0123a}
+.sign strong{display:block;font:400 clamp(1.35rem,5.6vw*var(--k),1.9rem)/2 var(--hand);color:#b0123a}
 .post{position:relative;max-width:26rem;width:100%;margin:0 auto;transform:rotate(2deg)}
 .stamp{padding:13px;background:radial-gradient(circle,#0000 5px,#fff 5.6px) -8px -8px/16px 16px round;filter:drop-shadow(0 5px 0 #e6c6ac)}
 .stamp img{width:100%;aspect-ratio:1125/1110;object-fit:cover;outline:5px solid #fff}
@@ -133,7 +134,7 @@ h1 span{display:block}
 .jury li{position:relative;z-index:0;width:min(100%,8.4rem);aspect-ratio:1;display:grid;place-content:center;text-align:center;border-radius:50%;background:var(--lamp);box-shadow:inset 0 0 0 5px var(--lamp),inset 0 0 0 7px #c9661f;color:var(--ink);margin-bottom:30px;line-height:1.2;font-weight:600}
 .jury li:nth-child(2n){background:var(--pink);box-shadow:inset 0 0 0 5px var(--pink),inset 0 0 0 7px #d23a63}
 .jury li::after{content:"";position:absolute;z-index:-1;left:calc(50% - 7px);top:97%;width:14px;height:40px;border-radius:0 0 7px 7px;background:#c77436}
-.jury li strong{font:400 clamp(1.3rem,5.4vw,1.6rem)/1.2 var(--title)}
+.jury li strong{font:400 clamp(1.3rem,5.4vw*var(--k),1.6rem)/1.2 var(--title)}
 
 /* món ăn: khăn trải đàn */
 #mon-an{background-color:#ffeedd;padding-top:0;padding-bottom:0}
@@ -179,7 +180,7 @@ h1 span{display:block}
 .arch{position:relative;width:min(100%,25rem);margin:0 auto}
 .arch>img:first-child{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 40%;border:9px solid var(--lamp);border-radius:999px 999px 26px 26px;box-shadow:0 0 0 7px var(--navy),0 0 0 12px var(--pink)}
 .arch>img+img{position:absolute;width:5.4rem;left:calc(50% - 2.7rem);top:-3.2rem}
-.bless blockquote{margin:0;font:400 clamp(1.7rem,7.4vw,2.8rem)/1.3 var(--title);color:var(--lamp);text-wrap:balance}
+.bless blockquote{margin:0;font:400 clamp(1.7rem,7.4vw*var(--k),2.8rem)/1.3 var(--title);color:var(--lamp);text-wrap:balance}
 .bless cite{display:block;margin:.5rem 0 1.5rem;font-style:normal}
 .bless p{font-size:1.1875rem;line-height:1.7;max-width:33em}
 .bless p+p{margin-top:1em}
@@ -194,7 +195,7 @@ footer p{font-size:1.1875rem;margin:.5rem 0 20px}
   .prep li{grid-template-columns:1fr;align-content:start;padding:20px 22px 26px}
   .prep li img{width:8.4rem}
   .jury ul{grid-template-columns:repeat(6,1fr)}
-  .jury li strong{font-size:clamp(1rem,2.6vw,1.6rem)}
+  .jury li strong{font-size:clamp(1rem,2.6vw*var(--k),1.6rem)}
   .menu ul{grid-template-columns:repeat(4,1fr)}
 }
 @media(min-width:900px){
@@ -217,7 +218,7 @@ footer p{font-size:1.1875rem;margin:.5rem 0 20px}
   .info{grid-area:4/1;padding:18px 20px 0 max(20px,calc((100vw - 1160px)/2));background:none}
   .scene{grid-area:2/2/6/3;align-self:end;width:min(100%,720px);margin:40px 0 -26px}
   .hero>.bulbs{grid-area:6/1/7/3;height:44px}
-  h1{font-size:clamp(2.6rem,5.2vw,4.8rem)}
+  h1{font-size:clamp(2.6rem,5.2vw*var(--k),4.8rem)}
   .hero::before,.hero::after{width:380px;left:-70px}.hero::after{left:auto;right:-70px}
   .where{margin-left:0}.info .acts{justify-content:start}
   .hang{top:calc(var(--nav) + 30px)}
