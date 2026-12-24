@@ -29,7 +29,7 @@ const ACTS = [
   ['Beautiful in white', 'Piano', 'Bảo Nam'],
   ['Christmas Minuet', 'Piano', 'Quỳnh Thư'],
   ['Điệu nhảy Cancan', 'Piano', 'Bảo Nam'],
-  ['For Elise', 'Piano', 'Phúc Long'],
+  ['Für Elise', 'Piano', 'Phúc Long'],
   ['Hãy vui cùng thế giới', 'Piano', 'Quang Nhật'],
   ['Hòa nhịp Giáng sinh', 'Piano', 'Thảo Nguyên'],
   ['Jingle Bell', 'Piano', 'Thảo Ngân'],
